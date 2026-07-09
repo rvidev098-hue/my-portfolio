@@ -1,0 +1,13 @@
+@use "@/app/_styles/global";
+
+@mixin line() {
+  border-top: 1px solid global.$color-lightBlue-2;
+  padding-top: 33px;
+}
+
+
+.content {
+
+  flex-direction: row;
+
+}

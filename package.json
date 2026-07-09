@@ -1,0 +1,42 @@
+{
+  "name": "my-next-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "bootstrap": "^5.3.8",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.23.24",
+    "fslightbox": "^3.7.4",
+    "fslightbox-react": "^2.0.0",
+    "lucide-react": "^0.553.0",
+    "next": "16.0.10",
+    "react": "18.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "18.3.1",
+    "react-hot-toast": "^2.6.0",
+    "react-icons": "^5.5.0",
+    "react-image-gallery": "^1.4.0",
+    "react-slick": "^0.31.0",
+    "react-square-web-payments-sdk": "^3.2.4-beta.1",
+    "react-toastify": "^11.0.5",
+    "sass": "^1.93.2",
+    "slick-carousel": "^1.8.1",
+    "universal-cookie": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/fslightbox-react": "^1.8.0",
+    "@types/node": "^20",
+    "@types/react": "^18.3.12",
+    "@types/react-bootstrap": "^1.0.1",
+    "@types/react-dom": "^18.3.1",
+    "@types/react-image-gallery": "^1.2.4",
+    "@types/react-slick": "^0.23.13",
+    "typescript": "^5"
+  }
+}
