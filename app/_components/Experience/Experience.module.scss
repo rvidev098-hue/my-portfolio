@@ -1,0 +1,83 @@
+.section {
+  background: var(--bg-secondary);
+}
+
+.timeline {
+  margin-top: 48px;
+  position: relative;
+  padding-left: 32px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: var(--border);
+  }
+}
+
+.item {
+  position: relative;
+  padding-bottom: 40px;
+
+  &:last-child {
+    padding-bottom: 0;
+  }
+}
+
+.marker {
+  position: absolute;
+  left: -32px;
+  top: 8px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+  border: 2px solid var(--accent);
+  z-index: 1;
+}
+
+.content {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  transition: border-color var(--transition);
+
+  &:hover {
+    border-color: var(--border-hover);
+  }
+}
+
+.period {
+  font-family: var(--font-mono), monospace;
+  font-size: 13px;
+  color: var(--accent-light);
+}
+
+.content h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 8px 0 12px;
+  color: var(--text-primary);
+}
+
+.at {
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.content p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 20px 24px;
+  }
+}
